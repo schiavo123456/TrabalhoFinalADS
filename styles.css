@@ -1,0 +1,93 @@
+/* Estilos Gerais */
+
+body {
+  background-color: #f8f9fa;
+}
+
+.card-header {
+  font-weight: bold;
+}
+
+
+/* Login */
+
+#loginScreen {
+  background: linear-gradient(135deg, #005bea, #00c6fb);
+}
+
+#loginScreen .card {
+  border-radius: 12px;
+}
+
+
+/* Área Principal */
+
+#appWrapper {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+#appRoot .card {
+  border-radius: 10px;
+}
+
+
+/* Teleconsultas */
+
+#teleFakeScreen,
+#teleProfessionalScreen {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+#teleFakeScreen .container,
+#teleProfessionalScreen .container {
+  max-width: 900px;
+}
+
+#teleProfessionalScreen textarea {
+  resize: none;
+}
+
+
+/* Espaço do Vídeo */
+
+#localVideo,
+#remoteVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#remoteVideo.docked {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 30%;
+  height: 30%;
+  border-radius: 6px;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 992px) {
+  #teleProfessionalScreen .row .col-lg-8,
+  #teleProfessionalScreen .row .col-lg-4 {
+    order: unset !important;
+  }
+}
+
+@media (max-width: 576px) {
+  #loginScreen .card {
+    width: 100%;
+    margin: 0 15px;
+  }
+}
+
+
+/* Animações */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
